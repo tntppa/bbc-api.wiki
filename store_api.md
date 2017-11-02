@@ -2,14 +2,12 @@
 ---
 | API列表 | 类型 | 描述 |
 |:-------------:|:-------------|:-------------|
-| [store.store_info](#) | POST | 订单列表 |
-| [member_order.order_cancel](#) | POST | 订单取消 |
-| [member_order.order_receive](#) | POST | 订单确认发货 |
-| [member_order.search_deliver](#) | POST | 订单物流信息 |
-| [member_cart.cart_list](#) | POST | 购物车列表 |
-| [member_cart.cart_add](#) | POST | 购物车添加 |
-| [member_cart.cart_del](#) | POST | 购物车删除 |
-| [member_cart.cart_edit_quantity](#) | POST | 购物车修改数量 |
+| [store.store_info](#) | GET | 店铺详情 |
+| [store.store_goods_class](#) | GET/POST | 店铺商品分类 |
+| [store.store_goods](#) | GET | 店铺商品列表 |
+| [store.favorites_list](#) | GET | 我的收藏店铺列表 |
+| [member_favorites_store.favorites_add](#) | POST | 我的收藏店铺新增 |
+| [member_favorites_store.favorites_del](#) | POST | 我的收藏店铺删除 |
 ---
 ## 店铺详情接口（POST）
 * URL：store-store_info.html
