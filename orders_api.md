@@ -132,7 +132,7 @@
 ##### 返回数据
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| quantity | 购买数量 |  |
-| goods_price | 商品价格 |  |
-| total_price | 商品总价 |  |
+| quantity | 购买数量 | null |
+| goods_price | 商品价格 | null |
+| total_price | 商品总价 | null |
 ---
