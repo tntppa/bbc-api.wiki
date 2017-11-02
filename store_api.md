@@ -5,7 +5,7 @@
 | [store.store_info](#) | GET | 店铺详情 |
 | [store.store_goods_class](#) | GET/POST | 店铺商品分类 |
 | [store.store_goods](#) | GET | 店铺商品列表 |
-| [store.favorites_list](#) | GET | 我的收藏店铺列表 |
+| [member_favorites_store.favorites_list](#) | GET | 我的收藏店铺列表 |
 | [member_favorites_store.favorites_add](#) | POST | 我的收藏店铺新增 |
 | [member_favorites_store.favorites_del](#) | POST | 我的收藏店铺删除 |
 ---
