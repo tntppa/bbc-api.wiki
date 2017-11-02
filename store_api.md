@@ -57,27 +57,57 @@
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
 | goods_id | 商品编号 | null |
-| goods_id | 商品编号 | null |
-| goods_id | 商品编号 | null |
-| goods_id | 商品编号 | null |
-| goods_name | 店铺商品分类 |  |
-| [store_info](#) | 店铺信息 |  |
-| [store_goods_class](#) | 店铺商品分类 |  |
-| [store_info](#) | 店铺信息 |  |
-| [store_goods_class](#) | 店铺商品分类 |  | 
- 商品名称
-goods_price 商品价格
-goods_marketprice 商品市场价
-goods_salenum 销量
-evaluation_good_star 评价星级
-evaluation_count 评价数
-sole_flag 是否手机专享
-group_flag 是否团购
-xianshi_flag 是否限时折扣
-goods_image 图片名称
-goods_image_url 图片地址
-is_fcode 是否为F码商品 1-是 0-否
-is_appoint 是否是预约商品 1-是 0-否
-is_presell 是否是预售商品 1-是 0-否
-have_gift 是否拥有赠品 1-是 0-否
+| goods_name | 商品名称 | null |
+| goods_price | 商品价格 | null |
+| goods_marketprice | 商品市场价 | null |
+| goods_salenum | 销量 | null |
+| evaluation_good_star | 评价星级 | null |
+| evaluation_count | 评价数 | null |
+| sole_flag | 是否手机专享 | null |
+| group_flag | 是否团购| null |
+| xianshi_flag | 是否限时折扣 | null |
+| goods_image |  图片名称 | null |
+| goods_image_url |  图片地址 | null |
+| is_fcode | 是否为F码商品 |  1-是 0-否 |
+| is_appoint | 是否是预约商品 |  1-是 0-否 | 
+| is_presell | 是否是预售商品 |  1-是 0-否 | 
+| have_gift | 是否拥有赠品 |  1-是 0-否 | 
+---
+## 我的收藏店铺列表接口（GET）
+* URL：member_favorites_store-favorites_list.html
+##### 请求数据
+---
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| key | 登录令牌 | null |
+
+---
+##### 返回数据
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| favorites_list | null | store_id 店铺ID<br>store_name 店铺名称<br>fav_time 收藏时间戳<br>fav_time_text 收藏时间<br>goods_count 商品数<br>store_collect 收藏数<br>store_avatar 店铺头像文件名<br>store_avatar_url 店铺头像文件URL |
+---
+## 我的收藏店铺新增接口（POST）
+* URL：member_favorites_store-favorites_add.html
+##### 请求数据
+---
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| store_id | 店铺ID | null |
+| key | 登录令牌 | null |
+---
+##### 返回数据
+* '1'
+---
+## 我的收藏店铺删除接口（POST）
+* URL：member_favorites_store-favorites_del.html
+##### 请求数据
+---
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| store_id | 店铺ID | null |
+| key | 登录令牌 | null |
+---
+##### 返回数据
+* '1'
 ---
