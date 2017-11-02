@@ -2,13 +2,22 @@
 ---
 | API列表 | 类型 | 描述 |
 |:-------------:|:-------------|:-------------|
-| [goods.class](#) | GET | 商品分类 |
-| [googds.storeage](#) | POST | 商品库存 |
-| [googds.list](#)  | GET | 商品列表 |
-| [googds.detail](#)  | GET | 商品详细信息 |
-| [googds.body](#)  | GET | 商品介绍信息 |
+| [login](#) | POST | 会员登录 |
+| [login.register](#) | POST | 会员注册 |
+| [logout](#) | POST | 会员退出登录 |
+| [member.index](#) | POST | 会员信息 |
+| [member_favorites.favorites_list](#) | POST | 收藏列表 |
+| [member_favorites.favorites_add](#) | POST | 收藏添加 |
+| [member_favorites.favorites_del](#) | POST | 收藏删除 |
+| [member_address.address_list](#) | POST | 地址列表 |
+| [member_address.address_info](#) | POST | 地址详细信息 |
+| [member_address.address_del](#) | POST | 地址删除 |
+| [member_address.address_add](#) | POST | 地址添加 |
+| [member_address.address_edit](#) | POST | 地址编辑 |
+| [member_address.area_list](#) | POST | 地区列表 |
+
 ---
-## 登陆接口（POST）
+## 会员登陆接口（POST）
 * URL：login.html
 ##### 请求数据
 ---
@@ -25,7 +34,7 @@
 | userid | 用户编号 | null |
 | key | 登陆令牌 | null |
 ---
-## 注册接口（POST）
+## 会员注册接口（POST）
 * URL：login-register.html
 ##### 请求数据
 ---
