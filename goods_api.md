@@ -64,14 +64,14 @@
 | goods_marketprice |  | 商品市场价 |
 | goods_salenum |  | 销量 |
 | evaluation_good_star |  | 评价星级 |
-| evaluation_count |  |  |
-| sole_flag |  |  |
-| group_flag |  |  |
-| xianshi_flag |  |  |
-| goods_image |  |  |
-| goods_image_url |  |  |
-| is_fcode |  |  |
-| is_appoint |  |  |
-| is_presell |  |  |
-| have_gift |  |  |
+| evaluation_count |  | 评价数 |
+| sole_flag |  | 是否手机专享 |
+| group_flag |  | 是否团购 |
+| xianshi_flag |  | 是否限时折扣 |
+| goods_image |  | 图片名称 |
+| goods_image_url |  | 图片地址 |
+| is_fcode | 1-是 0-否 | 是否为F码商品 |
+| is_appoint | 1-是 0-否 | 是否是预约商品 |
+| is_presell | 1-是 0-否 | 是否是预售商品 |
+| have_gift | 1-是 0-否 | 是否拥有赠品 |
 ---
