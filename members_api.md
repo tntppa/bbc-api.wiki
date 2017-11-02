@@ -79,7 +79,8 @@
 | feedback | 反馈内容 | null |
 ---
 ##### 返回数据
-* '1'
+* 成功 {"code":200,"datas":"1"}
+* 失败 {"code":500,"datas":{"error":"错误信息"}}
 ---
 ## 推荐品牌列表接口（GET）
 * URL：brand-recommend_list.html
@@ -103,7 +104,8 @@
 | client | 客户端类型 | android/WAP/iOS/WeChat |
 ---
 ##### 返回数据
-* '1'
+* 成功 {"code":200,"datas":"1"}
+* 失败 {"code":500,"datas":{"error":"错误信息"}}
 ---
 ## 会员信息接口（POST）
 * URL：member_index.html
@@ -148,7 +150,8 @@
 | key | 当前登录令牌 | null |
 ---
 ##### 返回数据
-* '1'
+* 成功 {"code":200,"datas":"1"}
+* 失败 {"code":500,"datas":{"error":"错误信息"}}
 ---
 ## 收藏删除接口（POST）
 * URL：member_favorites-favorites_del.html
@@ -160,7 +163,8 @@
 | key | 当前登录令牌 | null |
 ---
 ##### 返回数据
-* '1'
+* 成功 {"code":200,"datas":"1"}
+* 失败 {"code":500,"datas":{"error":"错误信息"}}
 ---
 ## 地址列表接口（POST）
 * URL：member_address-address_list.html
@@ -202,7 +206,9 @@
 | address_id | 地址编号 | null |
 ---
 ##### 返回数据
-* '1'
+* 成功 {"code":200,"datas":"1"}
+* 失败 {"code":500,"datas":{"error":"错误信息"}}
+
 ## 地址添加接口（POST）
 * URL：member_address-address_add.html
 ##### 请求参数
@@ -239,7 +245,8 @@
 | mob_phone | 手机号码 | null |
 ---
 ##### 返回数据
-* '1'
+* 成功 {"code":200,"datas":"1"}
+* 失败 {"code":500,"datas":{"error":"错误信息"}}
 ---
 ## 地区列表接口（POST）
 * URL：member_address-area_list.html
