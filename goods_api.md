@@ -44,32 +44,32 @@
 ##### 请求参数
 | 名称 | 类型 | 描述1 | 描述2 |
 |:-----------:|:-----------:|:-----------:|:-----------:|
-| key | null | 1-销量 2-浏览量 3-价格 空-按最新发布排序 | 排序方式 |
-| order | null | 1-升序 2-降序 | 排序方式 |
-| page | null | null | 每页数量 |
-| curpage | null | null | 当前页码 |
-| gc_id | null | null | 分类编号 |
-| keyword | null | null | 搜索关键字 |
+| key | int| 1-销量 2-浏览量 3-价格 空-按最新发布排序 | 排序方式 |
+| order | int | 1-升序 2-降序 | 排序方式 |
+| page | int | 10 | 每页数量 |
+| curpage | int | 1 | 当前页码 |
+| gc_id | int | 1 | 分类编号 |
+| keyword | string | 雏菊 | 搜索关键字 |
 | barcode | null | null | 商品条形码 |
-| b_id | null | null | 品牌ID |
+| b_id | int | 1 | 品牌ID |
 
 * gc_id、keyword、barcode、b_id 四选一不能同时出现
 ---
 ##### 返回数据
 | 名称 | 描述1 | 描述2 |
 |:-----------:|:-----------:|:-----------:|
-| goods_id | null | 商品编号 |
-| goods_name | null | 商品名称 |
-| goods_price | null | 商品价格 |
-| goods_marketprice | null | 商品市场价 |
-| goods_salenum | null | 销量 |
-| evaluation_good_star | null | 评价星级 |
-| evaluation_count | null | 评价数 |
-| sole_flag | null | 是否手机专享 |
-| group_flag | null | 是否团购 |
-| xianshi_flag | null | 是否限时折扣 |
-| goods_image | null | 图片名称 |
-| goods_image_url | null | 图片地址 |
+| goods_id | int| 商品编号 |
+| goods_name | string | 商品名称 |
+| goods_price | float | 商品价格 |
+| goods_marketprice | float | 商品市场价 |
+| goods_salenum | int | 销量 |
+| evaluation_good_star | int | 评价星级 |
+| evaluation_count | int | 评价数 |
+| sole_flag | bool | 是否手机专享 |
+| group_flag | bool | 是否团购 |
+| xianshi_flag | bool | 是否限时折扣 |
+| goods_image | string | 图片名称 |
+| goods_image_url | string | 图片地址 |
 | is_fcode | 1-是 0-否 | 是否为F码商品 |
 | is_appoint | 1-是 0-否 | 是否是预约商品 |
 | is_presell | 1-是 0-否 | 是否是预售商品 |
