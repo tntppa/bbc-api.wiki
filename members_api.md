@@ -2,7 +2,7 @@
 ---
 | API列表 | 类型 | 描述 |
 |:-------------:|:-------------|:-------------|
-| [login](#) | POST | 会员登录 |
+| [login-index](#) | POST | 会员登录 |
 | [login.register](#) | POST | 会员注册 |
 | [member_feedback.feedback_add](#) | POST | 意见反馈 |
 | [brand.recommend_list](#) | GET | 推荐品牌列表 |
@@ -20,7 +20,7 @@
 
 ---
 ## 会员登陆接口（POST）
-* URL：login.html
+* URL：login-index.html
 ##### 请求数据
 ---
 | 名称 | 描述1| 描述2 |
