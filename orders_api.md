@@ -25,7 +25,7 @@
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
 | [order_group_list](#) | 订单列表数据 | null |
-|└order_list | 订单列表 | order_id 订单id<br>order_sn 订单sn<br>store_name 店铺名称<br>goods_amount 商品总价<br>order_amount 订单总价<br>pd_amount 预存款支付总价<br>shipping_fee 运费<br>state_desc 状态文字<br>payment_name 支付方式文字<br>if_cancel 是否显示取消按钮 true/false<br>if_receive 是否显示确认收货按钮 true/false<br>if_lock 是否显示锁定中状态 true/false<br>if_deliver 是否显示查看物流按钮 true/false<br>extend_order_goods 订单商品列表|
+|└order_list | 订单列表 | order_id 订单id<br>order_sn 订单sn<br>store_name 店铺名称<br>goods_amount 商品总价<br>order_amount 订单总价<br>pd_amount 预存款支付总价<br>shipping_fee 运费<br>state_desc 状态文字<br>payment_name 支付方式文字<br>if_cancel 是否显示取消按钮 true/false<br>if_receive 是否显示确认收货按钮 true/false<br>if_lock 是否显示锁定中状态 true/false<br>if_deliver 是否显示查看物流按钮 true/false<br>extend_order_goods 订单商品列表<br>└goods_name 商品名称<br>└goods_price 商品价格<br>└goods_num 商品购买数量<br>└goods_image_url 商品图片地址 |
 |└pay_amount | 支付总额 | 该字段存在且大于0时显示支付按钮 |
 |└add_time | 订单提交时间| null |
 |└pay_sn | 支付编号 | null |
