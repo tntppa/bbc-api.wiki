@@ -4,6 +4,8 @@
 |:-------------:|:-------------|:-------------|
 | [login](#) | POST | 会员登录 |
 | [login.register](#) | POST | 会员注册 |
+| [member_feedback.feedback_add](#) | POST | 意见反馈 |
+| [brand.recommend_list](#) | GET | 推荐品牌列表 |
 | [logout](#) | POST | 会员退出登录 |
 | [member.index](#) | POST | 会员信息 |
 | [member_favorites.favorites_list](#) | POST | 收藏列表 |
