@@ -2,11 +2,11 @@
 ---
 | API列表 | 类型 | 描述 |
 |:-------------:|:-------------|:-------------|
-| [login-index](#) | POST | 会员登录 |
+| [login.index](#) | POST | 会员登录 |
 | [login.register](#) | POST | 会员注册 |
 | [member_feedback.feedback_add](#) | POST | 意见反馈 |
 | [brand.recommend_list](#) | GET | 推荐品牌列表 |
-| [logout](#) | POST | 会员退出登录 |
+| [logout.index](#) | POST | 会员退出登录 |
 | [member.index](#) | POST | 会员信息 |
 | [member_favorites.favorites_list](#) | POST | 收藏列表 |
 | [member_favorites.favorites_add](#) | POST | 收藏添加 |
@@ -94,7 +94,7 @@
 | brand_list | 品牌列表 | brand_id 品牌id<br>brand_name 品牌名称<br>brand_pic 品牌图片 |
 ---
 ## 退出登陆接口（POST）
-* URL：logout.html
+* URL：logout-index.html
 ##### 请求数据
 ---
 | 名称 | 描述1| 描述2 |
