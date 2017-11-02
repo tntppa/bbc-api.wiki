@@ -7,10 +7,10 @@
 | API列表 | 类型 | 描述 |
 |:-------------:|:-------------|:-------------|
 | [goods_class.index](#) | GET | 商品分类 |
-| [googds.storeage](#) | POST | 商品库存 |
-| [googds.list](#)  | GET | 商品列表 |
-| [googds.detail](#)  | GET | 商品详细信息 |
-| [googds.body](#)  | GET | 商品介绍信息 |
+| [goods.oms_goods_storage | POST | 商品库存 |
+| [goods.goods_list](#)  | GET | 商品列表 |
+| [goods.goods_detail](#)  | GET | 商品详细信息 |
+| [goods.goods_body](#)  | GET | 商品介绍信息 |
 
 ## 商品分类接口（GET）
 ---
@@ -24,7 +24,7 @@
 * 指定分类列表：有下级分类返回分类列表，无分类返回'0'
 
 ## 商品库存接口（POST）
-* url：goods_storeage.html
+* url：goods-oms_goods_storage.html
 ---
 ##### 请求参数
 | 名称 | 类型 | 是否必须 | 描述 |
