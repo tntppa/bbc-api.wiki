@@ -51,25 +51,25 @@
 | gc_id | null | null | 分类编号 |
 | keyword | null | null | 搜索关键字 |
 | barcode | null | null | 商品条形码 |
-| b_id | null |  | 品牌ID |
+| b_id | null | null | 品牌ID |
 
 * gc_id、keyword、barcode、b_id 四选一不能同时出现
 ---
 ##### 返回数据
 | 名称 | 描述1 | 描述2 |
 |:-----------:|:-----------:|:-----------:|
-| goods_id | | 商品编号 |
-| goods_name | | 商品名称 |
-| goods_price | | 商品价格 |
-| goods_marketprice |  | 商品市场价 |
-| goods_salenum |  | 销量 |
-| evaluation_good_star |  | 评价星级 |
-| evaluation_count |  | 评价数 |
-| sole_flag |  | 是否手机专享 |
-| group_flag |  | 是否团购 |
-| xianshi_flag |  | 是否限时折扣 |
-| goods_image |  | 图片名称 |
-| goods_image_url |  | 图片地址 |
+| goods_id | null | 商品编号 |
+| goods_name | null | 商品名称 |
+| goods_price | null | 商品价格 |
+| goods_marketprice | null | 商品市场价 |
+| goods_salenum | null | 销量 |
+| evaluation_good_star | null | 评价星级 |
+| evaluation_count | null | 评价数 |
+| sole_flag | null | 是否手机专享 |
+| group_flag | null | 是否团购 |
+| xianshi_flag | null | 是否限时折扣 |
+| goods_image | null | 图片名称 |
+| goods_image_url | null | 图片地址 |
 | is_fcode | 1-是 0-否 | 是否为F码商品 |
 | is_appoint | 1-是 0-否 | 是否是预约商品 |
 | is_presell | 1-是 0-否 | 是否是预售商品 |
