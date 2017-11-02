@@ -2,16 +2,14 @@
 ---
 | API列表 | 类型 | 描述 |
 |:-------------:|:-------------|:-------------|
-| [login](#) | POST | 会员登录 |
-| [login.register](#) | POST | 会员注册 |
-| [member_feedback.feedback_add](#) | POST | 意见反馈 |
-| [brand.recommend_list](#) | GET | 推荐品牌列表 |
-| [logout](#) | POST | 会员退出登录 |
-| [member.index](#) | POST | 会员信息 |
-| [member_favorites.favorites_list](#) | POST | 收藏列表 |
-| [member_favorites.favorites_add](#) | POST | 收藏添加 |
-| [member_favorites.favorites_del](#) | POST | 收藏删除 |
-
+| [member_order.order_list](#) | POST | 订单列表 |
+| [member_order.order_cancel](#) | POST | 订单取消 |
+| [member_order.order_receive](#) | POST | 订单确认发货 |
+| [member_order.search_deliver](#) | POST | 订单物流信息 |
+| [member_cart.cart_list](#) | POST | 购物车列表 |
+| [member_cart.cart_add](#) | POST | 购物车添加 |
+| [member_cart.cart_del](#) | POST | 购物车删除 |
+| [member_cart.cart_edit_quantity](#) | POST | 购物车修改数量 |
 ---
 ## 订单列表接口（POST）
 * URL：member_order-order_list.html
