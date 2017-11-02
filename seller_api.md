@@ -2,12 +2,12 @@
 ---
 | API列表 | 类型 | 描述 |
 |:-------------:|:-------------|:-------------|
-| [seller.login](#) | POST | 商家登陆 |
-| [seller.logout](#) | POST | 商家退出登陆 |
-| [seller_goods.goods_list](#) | POST | 商家商品列表 |
+| [seller_login.index](#) | POST | 商家登陆 |
+| [seller_logout.index](#) | POST | 商家退出登陆 |
+| [goods.goods_list](#) | POST | 商家商品列表 |
 ---
 ## 商家登陆接口（POST）
-* URL：store-store_info.html
+* URL：seller_login-index.html
 ##### 请求数据
 ---
 | 名称 | 描述1| 描述2 |
@@ -24,7 +24,7 @@
 | key| 登录令牌 | null |
 ---
 ## 商家退出登陆接口（POST）
-* URL：seller_logout.html
+* URL：seller_logout-index.html
 ##### 请求数据
 ---
 | 名称 | 描述1| 描述2 |
