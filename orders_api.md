@@ -47,7 +47,8 @@
 | order_id | 订单编号 |  |
 ---
 ##### 返回数据
-* '1'
+* 成功 {"code":200,"datas":"1"}
+
 ---
 ## 订单确认收货接口（POST）
 * URL：member_order-order_receive.html
@@ -59,7 +60,8 @@
 | order_id | 订单编号 |  |
 ---
 ##### 返回数据
-* '1'
+* 成功 {"code":200,"datas":"1"}
+
 ---
 ## 订单物流信息接口（POST）
 * URL：member_order-search_deliver.html
@@ -102,7 +104,7 @@
 | quantity | 购买数量 |  |
 ---
 ##### 返回数据
-* '1'
+* 成功 {"code":200,"datas":"1"}
 ---
 ## 购物车删除接口（POST）
 * URL：member_order-cart_del.html
@@ -114,7 +116,8 @@
 | cat_id | 购物车编号 |  |
 ---
 ##### 返回数据
-* '1'
+* 成功 {"code":200,"datas":"1"}
+
 ---
 ## 购物车修改接口（POST）
 * URL：member_order-cart_edit_quantity.html
