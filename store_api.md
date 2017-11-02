@@ -23,21 +23,6 @@
 ##### 返回数据
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| [store_info](#) | 店铺数据 | store_id 店铺ID<br>
-store_name 店铺名称<br>
-store_avatar 店铺头像<br>
-goods_count 商品数<br>
-store_collect 收藏数<br>
-is_favorate 如果传递登录令牌，则返回该店铺是否已被收藏<br>
-is_own_shop 是否自营店<br>
-store_credit_text 店铺动态评分<br>
-mb_title_img 页头背景图<br>
-mb_sliders 轮播多图<br>
- └img: 图片名称<br>
- └imgUrl: 图片地址<br>
- └type: 链接类型 （1: URL地址 2: 商品ID）<br>
- └link: 链接内容 URL地址或商品ID<br>
-rec_goods_list_count 推荐商品数<br>
-rec_goods_list 推荐商品 |
+| [store_info](#) | 店铺数据 | store_id 店铺ID<br>store_name 店铺名称<br>store_avatar 店铺头像<br>goods_count 商品数<br>store_collect 收藏数<br>is_favorate 如果传递登录令牌，则返回该店铺是否已被收藏<br>is_own_shop 是否自营店<br>store_credit_text 店铺动态评分<br>mb_title_img 页头背景图<br>mb_sliders 轮播多图<br>└img: 图片名称<br>└imgUrl: 图片地址<br>└type: 链接类型 （1: URL地址 2: 商品ID）<br>└link: 链接内容 URL地址或商品ID<br>rec_goods_list_count 推荐商品数<br>rec_goods_list 推荐商品 |
 
 ---
