@@ -50,7 +50,7 @@
 | curpage | int | 1 | 当前页码 |
 | gc_id | int | 1 | 分类编号 |
 | keyword | string | 雏菊 | 搜索关键字 |
-| barcode |  |  | 商品条形码 |
+| barcode | null | null | 商品条形码 |
 | b_id | int | 1 | 品牌ID |
 
 * gc_id、keyword、barcode、b_id 四选一不能同时出现
@@ -91,7 +91,7 @@
 |:-----------:|:-----------:|:-----------:|:-----------:|
 | [goods_info](#) | 商品信息 | null | null |
 | [store_info](#)| 店铺信息 | null | null |
-| spec_list | 规格列表 |  | null |
+| spec_list | 规格列表 | null | null |
 | gift_array | 赠品数组 | null | null |
 | spec_image | 规格图片 | null | null |
 | goods_image| 商品图片 | null | null |
