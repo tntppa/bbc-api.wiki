@@ -17,16 +17,16 @@
 ---
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| key | 当前登录令牌 | null |
+| key | 当前登录令牌 |  |
 ---
 ##### 返回数据
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| [order_group_list](#) | 订单列表数据 | null |
+| [order_group_list](#) | 订单列表数据 |  |
 |└order_list | 订单列表 | order_id 订单id<br>order_sn 订单sn<br>store_name 店铺名称<br>goods_amount 商品总价<br>order_amount 订单总价<br>pd_amount 预存款支付总价<br>shipping_fee 运费<br>state_desc 状态文字<br>payment_name 支付方式文字<br>if_cancel 是否显示取消按钮 true/false<br>if_receive 是否显示确认收货按钮 true/false<br>if_lock 是否显示锁定中状态 true/false<br>if_deliver 是否显示查看物流按钮 true/false<br>extend_order_goods 订单商品列表<br>└goods_name 商品名称<br>└goods_price 商品价格<br>└goods_num 商品购买数量<br>└goods_image_url 商品图片地址 |
 |└pay_amount | 支付总额 | 该字段存在且大于0时显示支付按钮 |
-|└add_time | 订单提交时间| null |
-|└pay_sn | 支付编号 | null |
+|└add_time | 订单提交时间|  |
+|└pay_sn | 支付编号 |  |
 ---
 ##### 订单状态附录
 | 名称 | 状态 |
@@ -43,8 +43,8 @@
 ---
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| key | 当前登录令牌 | null |
-| order_id | 订单编号 | null |
+| key | 当前登录令牌 |  |
+| order_id | 订单编号 |  |
 ---
 ##### 返回数据
 * '1'
@@ -55,8 +55,8 @@
 ---
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| key | 当前登录令牌 | null |
-| order_id | 订单编号 | null |
+| key | 当前登录令牌 |  |
+| order_id | 订单编号 |  |
 ---
 ##### 返回数据
 * '1'
@@ -67,15 +67,15 @@
 ---
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| key | 当前登录令牌 | null |
-| order_id | 订单编号 | null |
+| key | 当前登录令牌 |  |
+| order_id | 订单编号 |  |
 ---
 ##### 返回数据
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| express_name | 物流公司名称 | null |
-| shipping_code | 物流编号 | null |
-| deliver_info | 物流信息 | null |
+| express_name | 物流公司名称 |  |
+| shipping_code | 物流编号 |  |
+| deliver_info | 物流信息 |  |
 ---
 ## 购物车列表接口（POST）
 * URL：member_order-cart_list.html
@@ -83,13 +83,13 @@
 ---
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| key | 当前登录令牌 | null |
+| key | 当前登录令牌 |  |
 ---
 ##### 返回数据
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
 | cart_list | 购物车信息列表 | cart_id 购物车编号<br>buyer_id 买家member_id<br>store_id 店铺编号<br>store_name 店铺名称<br>goods_id 商品编号<br>goods_name 商品名称<br>goods_price 商品价格<br>goods_num 购买数量<br>goods_image_url 图片地址<br>goods_sum 商品总价 |
-| sum | 购物车总价 | null |
+| sum | 购物车总价 |  |
 ---
 ## 购物车添加接口（POST）
 * URL：member_order-cart_add.html
@@ -97,9 +97,9 @@
 ---
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| key | 当前登录令牌 | null |
-| goods_id | 商品编号 | null |
-| quantity | 购买数量 | null |
+| key | 当前登录令牌 |  |
+| goods_id | 商品编号 |  |
+| quantity | 购买数量 |  |
 ---
 ##### 返回数据
 * '1'
@@ -110,8 +110,8 @@
 ---
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| key | 当前登录令牌 | null |
-| cat_id | 购物车编号 | null |
+| key | 当前登录令牌 |  |
+| cat_id | 购物车编号 |  |
 ---
 ##### 返回数据
 * '1'
@@ -122,14 +122,14 @@
 ---
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| key | 当前登录令牌 | null |
-| cat_id | 购物车编号 | null |
-| quantity | 新的购买数量 | null |
+| key | 当前登录令牌 |  |
+| cat_id | 购物车编号 |  |
+| quantity | 新的购买数量 |  |
 ---
 ##### 返回数据
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| quantity | 购买数量 | null |
-| goods_price | 商品价格 | null |
-| total_price | 商品总价 | null |
+| quantity | 购买数量 |  |
+| goods_price | 商品价格 |  |
+| total_price | 商品总价 |  |
 ---
