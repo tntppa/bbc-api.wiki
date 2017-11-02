@@ -6,7 +6,7 @@
 
 | API列表 | 类型 | 描述 |
 |:-------------:|:-------------|:-------------|
-| [goods.class](#) | GET | 商品分类 |
+| [goods_class.index](#) | GET | 商品分类 |
 | [googds.storeage](#) | POST | 商品库存 |
 | [googds.list](#)  | GET | 商品列表 |
 | [googds.detail](#)  | GET | 商品详细信息 |
@@ -16,8 +16,8 @@
 ---
 | 接口名称 | 类型 | URL |
 |:-------------:|:-------------|:-------------|
-| 一级分类列表(#) | GET | goods_class.html |
-| 指定分类类别(#) | GET | goods_class.html?gc_id=2 |
+| 一级分类列表(#) | GET | goods_class-index.html |
+| 指定分类类别(#) | GET | goods_class.html-index?gc_id=2 |
 ---
 ##### 返回数据
 * 一级分类列表：暂无文档
