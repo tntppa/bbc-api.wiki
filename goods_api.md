@@ -89,16 +89,16 @@
 ##### 返回数据
 | 名称 | 描述1 | 描述2 | 描述3 |
 |:-----------:|:-----------:|:-----------:|:-----------:|
-| [goods_info](#) | 商品信息 |  |  |
-| [store_info](#)| 店铺信息 |  | |
-| spec_list | 规格列表 |  | |
-| gift_array | 赠品数组 |  | |
-| spec_image | 规格图片 |  | |
-| goods_image| 商品图片 |  | |
-| goods_commend_list| 推荐商品列表 |  | |
-| mansong_info | 满即送信息 |  | |
-| is_favorate | 是否已经收藏 | 请求时需提交key | |
-| cart_count| 购物车数量 | 请求时需提交key | |
+| [goods_info](#) | 商品信息 | null | null |
+| [store_info](#)| 店铺信息 | null | null |
+| spec_list | 规格列表 |  | null |
+| gift_array | 赠品数组 | null | null |
+| spec_image | 规格图片 | null | null |
+| goods_image| 商品图片 | null | null |
+| goods_commend_list| 推荐商品列表 | null | null |
+| mansong_info | 满即送信息 | null | null |
+| is_favorate | 是否已经收藏 | 请求时需提交key | null |
+| cart_count| 购物车数量 | 请求时需提交key | null |
 ---
 ## 商品介绍信息接口(GET)
 * url：goods-goods_body.html
