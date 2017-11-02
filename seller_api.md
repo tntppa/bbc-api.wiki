@@ -34,7 +34,9 @@
 | client | 客户端类型 | windows |
 ---
 ##### 返回数据
-* '1'
+* 成功 {"code":200,"datas":"1"}
+* 失败 {"code":500,"datas":{"error":"错误信息"}}
+
 ---
 ## 商家商品列表接口（POST）
 * URL：seller_goods-goods_list.html
