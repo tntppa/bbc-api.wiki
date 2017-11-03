@@ -7,7 +7,7 @@
 | [member_feedback.feedback_add](#) | POST | 意见反馈 |
 | [brand.recommend_list](#) | GET | 推荐品牌列表 |
 | [logout.index](#) | POST | 会员退出登录 |
-| [member.index](#) | POST | 会员信息 |
+| [member_index.index](#) | POST | 会员信息 |
 | [member_favorites.favorites_list](#) | POST | 收藏列表 |
 | [member_favorites.favorites_add](#) | POST | 收藏添加 |
 | [member_favorites.favorites_del](#) | POST | 收藏删除 |
