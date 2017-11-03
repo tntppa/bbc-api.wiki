@@ -16,7 +16,7 @@
 | [member_address.address_del](#) | POST | 地址删除 |
 | [member_address.address_add](#) | POST | 地址添加 |
 | [member_address.address_edit](#) | POST | 地址编辑 |
-| [member_address.area_list](#) | POST | 地区列表 |
+| [area.area_list](#) | POST | 地区列表 |
 
 ---
 ## 会员登陆接口（POST）
@@ -249,7 +249,7 @@
 * 失败 {"code":500,"datas":{"error":"错误信息"}}
 ---
 ## 地区列表接口（POST）
-* URL：member_address-area_list.html
+* URL：area-area_list.html
 ##### 请求参数
 ---
 | 名称 | 描述1| 描述2 |
