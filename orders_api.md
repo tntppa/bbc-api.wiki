@@ -9,7 +9,7 @@
 | [member_cart.cart_list](#) | POST | 购物车列表 |
 | [member_cart.cart_add](#) | POST | 购物车添加 |
 | [member_cart.cart_del](#) | POST | 购物车删除 |
-| [member_cart.cart_count](#) | POST | 购物车修改数量 |
+| [member_cart.cart_edit_quantity](#) | POST | 购物车修改数量 |
 ---
 ## 订单列表接口（POST）
 * URL：member_order-order_list.html
@@ -120,7 +120,7 @@
 
 ---
 ## 购物车修改接口（POST）
-* URL：member_order-cart_count.html
+* URL：member_cart-cart_edit_quantity.html
 ##### 请求数据
 ---
 | 名称 | 描述1| 描述2 |
