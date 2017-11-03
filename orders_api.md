@@ -80,7 +80,7 @@
 | deliver_info | 物流信息 | null |
 ---
 ## 购物车列表接口（POST）
-* URL：member_order-cart_list.html
+* URL：member_cart-cart_list.html
 ##### 请求数据
 ---
 | 名称 | 描述1| 描述2 |
@@ -94,7 +94,7 @@
 | sum | 购物车总价 | null |
 ---
 ## 购物车添加接口（POST）
-* URL：member_order-cart_add.html
+* URL：member_cart-cart_add.html
 ##### 请求数据
 ---
 | 名称 | 描述1| 描述2 |
@@ -107,7 +107,7 @@
 * 成功 {"code":200,"datas":"1"}
 ---
 ## 购物车删除接口（POST）
-* URL：member_order-cart_del.html
+* URL：member_cart-cart_del.html
 ##### 请求数据
 ---
 | 名称 | 描述1| 描述2 |
