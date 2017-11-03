@@ -108,7 +108,7 @@
 * 失败 {"code":500,"datas":{"error":"错误信息"}}
 ---
 ## 会员信息接口（POST）
-* URL：member_index.html
+* URL：member_index-index.html
 ##### 请求参数
 ---
 | 名称 | 描述1| 描述2 |
