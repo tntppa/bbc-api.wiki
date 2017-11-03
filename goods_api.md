@@ -7,7 +7,7 @@
 | API列表 | 类型 | 描述 |
 |:-------------:|:-------------|:-------------|
 | [goods_class.index](#) | GET | 商品分类 |
-| [goods.oms_goods_storage | POST | 商品库存 |
+| [goods.oms_goods_storage](#) | POST | 商品库存 |
 | [goods.goods_list](#)  | GET | 商品列表 |
 | [goods.goods_detail](#)  | GET | 商品详细信息 |
 | [goods.goods_body](#)  | GET | 商品介绍信息 |
