@@ -16,8 +16,8 @@
 ---
 | 接口名称 | 类型 | URL |
 |:-------------:|:-------------|:-------------|
-| 一级分类列表(#) | GET | goods_class-index.html |
-| 指定分类类别(#) | GET | goods_class.html-index?gc_id=2 |
+| [一级分类列表](#) | GET | goods_class-index.html |
+| [指定分类类别](#) | GET | goods_class.html-index?gc_id=2 |
 ---
 ##### 返回数据
 * 一级分类列表：暂无文档
