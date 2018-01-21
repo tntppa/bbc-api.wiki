@@ -251,10 +251,10 @@
 | zk_list | 发票信息列表 | null |
 
 *rpt_list 红包展示说明<br>
-值用竖线分割，第一个数字为红包ID，第二个数字为红包面额。例：3竖线100
-网页端展示示例：
-`<select id="rpt" name="rpt">`
-  `<option value="竖线0.00">选择平台红包</option>`
- `<option value="5竖线300">300元红包 有效期至 2015-06-09 消费满20000.00可用</option>`
-`</select>`
+值用竖线分割，第一个数字为红包ID，第二个数字为红包面额。例：3`|`100
+网页端展示示例`:`<br>
+`<select id="rpt" name="rpt">`<br>
+  `<option value="竖线0.00">选择平台红包</option>`<br>
+ `<option value="5竖线300">300元红包 有效期至 2015-06-09 消费满20000.00可用</option>`<br>
+`</select>`<br>
 ---
