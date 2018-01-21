@@ -1,6 +1,6 @@
 # 订单相关接口列表
 ---
-| API列表 | 类型 | 描述 | mobilapi |
+| API列表 | 类型 | 描述 | mobileapi |
 |:-------------:|:-------------|:-------------|:-------------|
 | [member_order.order_list](#) | POST | 订单列表 | true |
 | [member_order.order_cancel](#) | POST | 订单取消 | true |
