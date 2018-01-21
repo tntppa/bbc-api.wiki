@@ -7,7 +7,7 @@
 | API列表 | 类型 | 描述 | mobileapi |
 |:-------------:|:-------------|:-------------|:-------------|
 | [goods_class.index](#) | GET | 商品分类 | true |
-| [goods.oms_goods_storage](#) | POST | 商品库存 | true |
+| [goods.oms_goods_storage](#) | POST | 商品库存 | false|
 | [goods.goods_list](#)  | GET | 商品列表 | true |
 | [goods.goods_detail](#)  | GET | 商品详细信息 | true |
 | [goods.goods_body](#)  | GET | 商品介绍信息 | true | 
