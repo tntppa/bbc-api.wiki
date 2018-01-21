@@ -1,13 +1,13 @@
 # 店铺相关接口列表
 ---
-| API列表 | 类型 | 描述 |
-|:-------------:|:-------------|:-------------|
-| [store.store_info](#) | GET | 店铺详情 |
-| [store.store_goods_class](#) | GET/POST | 店铺商品分类 |
-| [store.store_goods](#) | GET | 店铺商品列表 |
-| [member_favorites_store.favorites_list](#) | GET | 我的收藏店铺列表 |
-| [member_favorites_store.favorites_add](#) | POST | 我的收藏店铺新增 |
-| [member_favorites_store.favorites_del](#) | POST | 我的收藏店铺删除 |
+| API列表 | 类型 | 描述 | mobileapi |
+|:-------------:|:-------------|:-------------|:-----------------|
+| [store.store_info](#) | GET | 店铺详情 | true |
+| [store.store_goods_class](#) | GET/POST | 店铺商品分类 | true |
+| [store.store_goods](#) | GET | 店铺商品列表 | true |
+| [member_favorites_store.favorites_list](#) | GET | 我的收藏店铺列表 | true |
+| [member_favorites_store.favorites_add](#) | POST | 我的收藏店铺新增 | true |
+| [member_favorites_store.favorites_del](#) | POST | 我的收藏店铺删除 | true |
 ---
 ## 店铺详情接口（POST）
 * URL：store-store_info.html
