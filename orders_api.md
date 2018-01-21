@@ -210,56 +210,58 @@
 立即购买： 第一个数字为商品编号，第二个数字为购买数量，用竖线分割。例：232`|`1 <br> 
 购物车购买：第一个数字为购物车编号，第二个数字为购买数量，用竖线分割。多组用半角逗号<br>
 分割，例：232`|`1,110`|`2 232商品购买1个，110商品购买2个<br>
-<h5>
+</h5>
 ---
 ##### 返回数据
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
-| ifcart | 发票信息列表 | null |
-| store_cart_list | 发票信息列表 | null |
-| --goods_list | 发票信息列表 | null |
-| ----goods_num | 发票信息列表 | null |
-| ----goods_id | 发票信息列表 | null |
-| ----goods_commonid | 发票信息列表 | null |
-| ----store_id | 发票信息列表 | null |
-| ----goods_name | 发票信息列表 | null |
-| ----goods_price | 发票信息列表 | null |
-| ----goods_image_url | 发票信息列表 | null |
-| ----transport_id | 发票信息列表 | null |
-| ----goods_freight | 发票信息列表 | null |
-| ----goods_storage | 发票信息列表 | null |
-| ----state | 发票信息列表 | null |
+| ifcart | 购物车购买标志 | null |
+| store_cart_list | 购物车列表 | 店铺编号为下标的数组 |
+| --goods_list | 商品列表 | null |
+| ----goods_num | 购买数量 | null |
+| ----goods_id | 商品编号 | null |
+| ----goods_commonid | 商品通用编号 | null |
+| ----store_id | 店铺编号 | null |
+| ----goods_name | 商品名称 | null |
+| ----goods_price | 商品价格 | null |
+| ----goods_image_url | 商品图片 | null |
+| ----transport_id | 运费模板编号 | null |
+| ----goods_freight | 运费 | null |
+| ----goods_storage | 库存 | null |
+| ----state | 商品是否有效 | true/false |
 | ----storage_state | 发票信息列表 | null |
-| ----cart_id | 发票信息列表 | null |
-| ----bl_id | 发票信息列表 | null |
-| ----promotions_id | 发票信息列表 | null |
-| ----ifxianshi | 发票信息列表 | null |
-| ----premiums | 发票信息列表 | null |
-| ----goods_total | 发票信息列表 | null |
-| --store_goods_total | 发票信息列表 | null |
-| --store_mansong_rule_list | 发票信息列表 | null |
-| --store_vouche_list | 发票信息列表 | null |
-| --freight | 发票信息列表 | null |
-| --freight_message | 发票信息列表 | null |
-| --store_name | 发票信息列表 | null |
-| freight_hash | 发票信息列表 | null |
-| address_info | 发票信息列表 | null |
-| ifshow_offpay | 发票信息列表 | null |
-| vat_hash | 发票信息列表 | null |
-| inv_info | 发票信息列表 | null |
-| available_predeposit | 发票信息列表 | null |
-| rpt_list | 发票信息列表 | null |
-| --rpacket_price | 发票信息列表 | null |
-| --rpacket_limit | 发票信息列表 | null |
-| --rpacket_t_id | 发票信息列表 | null |
-| --desc | 发票信息列表 | null |
-| zk_list | 发票信息列表 | null |
+| ----cart_id | 购物车编号 | null |
+| ----bl_id | 组合销售编号 | null |
+| ----promotions_id | null | null |
+| ----ifxianshi | null | null |
+| ----premiums | 赠品标志 | null |
+| ----goods_total | 总价 | null |
+| --store_goods_total | 店铺商品总价 | 店铺编号为下标的数组 |
+| --store_mansong_rule_list | 满送规则列表 | 店铺编号为下标的数组 |
+| --store_vouche_list | 店铺代金券列表 | 数组下标是voucher_t_id |
+| --freight | 是否免运费 |  0-免运费 1-需要计算运费 |
+| --freight_message | 免运费时的说明 | null |
+| --store_name | 店铺名称 | null |
+| freight_hash | 运费hash | 选择地区时作为参数提交 |
+| address_info | 收货地址信息 | null |
+| ifshow_offpay | 支持货到付款时为true | null |
+| vat_hash | 发票信息hash | null |
+| inv_info | 发票信息 | null |
+| available_predeposit | 可用预存款 | null |
+| rpt_list | 平台红包列表 | 返回所有可用平台红包，地区变化后运费会变化，订单总价会变化，红包会有变化 |
+| --rpacket_price | 红包面额 | null |
+| --rpacket_limit | 满足这个值后才可以使用红包 | 当为0时表示使用无限制 |
+| --rpacket_t_id | 红包ID | null |
+| --desc | 红包描述 | 例：300元红包 有效期至 2015-06-09 消费满20000.00可用 |
+| zk_list |  会员享受折扣描述 数组格式，下标为店铺ID，值为折扣内容描述 | null |
 
-*rpt_list 红包展示说明<br>
+<h5>
+注：rpt_list 红包展示说明<br>
 值用竖线分割，第一个数字为红包ID，第二个数字为红包面额。例：3`|`100
 网页端展示示例`:`<br>
 `<select id="rpt" name="rpt">`<br>
   `<option value="竖线0.00">选择平台红包</option>`<br>
  `<option value="5竖线300">300元红包 有效期至 2015-06-09 消费满20000.00可用</option>`<br>
 `</select>`<br>
+</h5>
 ---
