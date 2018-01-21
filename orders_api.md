@@ -203,8 +203,8 @@
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
 | key | 当前登录令牌 | null |
-| cart_id | 购物参数 | 立即购买： 第一个数字为商品编号，第二个数字为购买数量，用竖线分割。例：232|1  
-购物车购买：第一个数字为购物车编号，第二个数字为购买数量，用竖线分割。多组用半角逗号分割，例：232|1,110|2 232商品购买1个，110商品购买2个 |
+| cart_id | 购物参数 | 立即购买： 第一个数字为商品编号，第二个数字为购买数量，用竖线分割。例：'232|1'  
+购物车购买：第一个数字为购物车编号，第二个数字为购买数量，用竖线分割。多组用半角逗号分割，例：'232|1','110|2' 232商品购买1个，110商品购买2个 |
 | ifcart | 购物车购买标准 | null |
 ---
 ##### 返回数据
@@ -237,6 +237,24 @@
 | --freight | 发票信息列表 | null |
 | --freight_message | 发票信息列表 | null |
 | --store_name | 发票信息列表 | null |
-| --store_name | 发票信息列表 | null |
-| --store_name | 发票信息列表 | null |
+| freight_hash | 发票信息列表 | null |
+| address_info | 发票信息列表 | null |
+| ifshow_offpay | 发票信息列表 | null |
+| vat_hash | 发票信息列表 | null |
+| inv_info | 发票信息列表 | null |
+| available_predeposit | 发票信息列表 | null |
+| rpt_list | 发票信息列表 | null |
+| --rpacket_price | 发票信息列表 | null |
+| --rpacket_limit | 发票信息列表 | null |
+| --rpacket_t_id | 发票信息列表 | null |
+| --desc | 发票信息列表 | null |
+| zk_list | 发票信息列表 | null |
+
+*rpt_list 红包展示说明
+值用竖线分割，第一个数字为红包ID，第二个数字为红包面额。例：3|100
+网页端展示示例：
+<select id="rpt" name="rpt">
+  <option value="|0.00">选择平台红包</option>
+  <option value="5|300">300元红包 有效期至 2015-06-09 消费满20000.00可用</option>
+</select>
 ---
