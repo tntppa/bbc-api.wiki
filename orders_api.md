@@ -1,16 +1,20 @@
 # 订单相关接口列表
 ---
-| API列表 | 类型 | 描述 |
-|:-------------:|:-------------|:-------------|
-| [member_order.order_list](#) | POST | 订单列表 |
-| [member_order.order_cancel](#) | POST | 订单取消 |
-| [member_order.order_receive](#) | POST | 订单确认发货 |
-| [member_order.search_deliver](#) | POST | 订单物流信息 |
-| [member_cart.cart_list](#) | POST | 购物车列表 |
-| [member_cart.cart_add](#) | POST | 购物车添加 |
-| [member_cart.cart_del](#) | POST | 购物车删除 |
-| [member_cart.cart_edit_quantity](#) | POST | 购物车修改数量 |
-| [member_invoice. invoice_list](#) | POST | 发票列表 |
+| API列表 | 类型 | 描述 | mobilapi |
+|:-------------:|:-------------|:-------------|:-------------|
+| [member_order.order_list](#) | POST | 订单列表 | true |
+| [member_order.order_cancel](#) | POST | 订单取消 | true |
+| [member_order.order_receive](#) | POST | 订单确认发货 | true |
+| [member_order.search_deliver](#) | POST | 订单物流信息 | true |
+| [member_cart.cart_list](#) | POST | 购物车列表 | true |
+| [member_cart.cart_add](#) | POST | 购物车添加 | true |
+| [member_cart.cart_del](#) | POST | 购物车删除 | true |
+| [member_cart.cart_edit_quantity](#) | POST | 购物车修改数量 | true |
+| [member_invoice.invoice_list](#) | POST | 发票列表 | true |
+| [member_invoice.invoice_add](#) | POST | 发票添加 | true |
+| [member_invoice.invoice_del](#) | POST | 发票删除 | true |
+| [member_invoice.invoice_content_list](#) | POST | 发票内容列表 | true |
+| [member_buy.buy_step1](#) | POST | 购买第一步 | true |
 ---
 ## 订单列表接口（POST）
 * URL：member_order-order_list.html
@@ -211,10 +215,12 @@
 购物车购买：第一个数字为购物车编号，第二个数字为购买数量，用竖线分割。多组用半角逗号<br>
 分割，例：232`|`1,110`|`2 232商品购买1个，110商品购买2个<br>
 </h5>
+
 ---
+
 ##### 返回数据
 | 名称 | 描述1| 描述2 |
-|:-------------:|:-------------|:-------------|
+|:-------------|:-------------|:-------------|
 | ifcart | 购物车购买标志 | null |
 | store_cart_list | 购物车列表 | 店铺编号为下标的数组 |
 | --goods_list | 商品列表 | null |
@@ -256,6 +262,7 @@
 | zk_list |  会员享受折扣描述 数组格式，下标为店铺ID，值为折扣内容描述 | null |
 
 <h5>
+
 注：rpt_list 红包展示说明<br>
 值用竖线分割，第一个数字为红包ID，第二个数字为红包面额。例：3`|`100
 网页端展示示例`:`<br>
@@ -263,5 +270,7 @@
   `<option value="竖线0.00">选择平台红包</option>`<br>
  `<option value="5竖线300">300元红包 有效期至 2015-06-09 消费满20000.00可用</option>`<br>
 `</select>`<br>
+
 </h5>
+
 ---
