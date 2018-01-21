@@ -1,16 +1,16 @@
 # 订单相关接口列表
 ---
-| API列表 | 类型 | 描述 |
-|:-------------:|:-------------|:-------------|
-| [member_order.order_list](#) | POST | 订单列表 |
-| [member_order.order_cancel](#) | POST | 订单取消 |
-| [member_order.order_receive](#) | POST | 订单确认发货 |
-| [member_order.search_deliver](#) | POST | 订单物流信息 |
-| [member_cart.cart_list](#) | POST | 购物车列表 |
-| [member_cart.cart_add](#) | POST | 购物车添加 |
-| [member_cart.cart_del](#) | POST | 购物车删除 |
-| [member_cart.cart_edit_quantity](#) | POST | 购物车修改数量 |
-| [member_invoice. invoice_list](#) | POST | 发票列表 |
+| API列表 | 类型 | 描述 | mobileapi |
+|:-------------:|:-------------|:-------------|:---------|
+| [member_order.order_list](#) | POST | 订单列表 | true |
+| [member_order.order_cancel](#) | POST | 订单取消 | true |
+| [member_order.order_receive](#) | POST | 订单确认发货 | true |
+| [member_order.search_deliver](#) | POST | 订单物流信息 | true |
+| [member_cart.cart_list](#) | POST | 购物车列表 | true |
+| [member_cart.cart_add](#) | POST | 购物车添加 | true |
+| [member_cart.cart_del](#) | POST | 购物车删除 | true |
+| [member_cart.cart_edit_quantity](#) | POST | 购物车修改数量 | true |
+| [member_invoice. invoice_list](#) | POST | 发票列表 | true |
 ---
 ## 订单列表接口（POST）
 * URL：member_order-order_list.html
