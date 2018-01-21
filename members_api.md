@@ -1,22 +1,22 @@
 # 会员相关接口列表
 ---
-| API列表 | 类型 | 描述 |
-|:-------------:|:-------------|:-------------|
-| [login.index](#) | POST | 会员登录 |
-| [login.register](#) | POST | 会员注册 |
-| [member_feedback.feedback_add](#) | POST | 意见反馈 |
-| [brand.recommend_list](#) | GET | 推荐品牌列表 |
-| [logout.index](#) | POST | 会员退出登录 |
-| [member_index.index](#) | POST | 会员信息 |
-| [member_favorites.favorites_list](#) | POST | 收藏列表 |
-| [member_favorites.favorites_add](#) | POST | 收藏添加 |
-| [member_favorites.favorites_del](#) | POST | 收藏删除 |
-| [member_address.address_list](#) | POST | 地址列表 |
-| [member_address.address_info](#) | POST | 地址详细信息 |
-| [member_address.address_del](#) | POST | 地址删除 |
-| [member_address.address_add](#) | POST | 地址添加 |
-| [member_address.address_edit](#) | POST | 地址编辑 |
-| [area.area_list](#) | POST | 地区列表 |
+| API列表 | 类型 | 描述 | mobileapi |
+|:-------------:|:-------------|:-------------|:-----------|
+| [login.index](#) | POST | 会员登录 | true |
+| [login.register](#) | POST | 会员注册 | true |
+| [member_feedback.feedback_add](#) | POST | 意见反馈 | true |
+| [brand.recommend_list](#) | GET | 推荐品牌列表 | true |
+| [logout.index](#) | POST | 会员退出登录 | true |
+| [member_index.index](#) | POST | 会员信息 | true |
+| [member_favorites.favorites_list](#) | POST | 收藏列表 | true |
+| [member_favorites.favorites_add](#) | POST | 收藏添加 | true |
+| [member_favorites.favorites_del](#) | POST | 收藏删除 | true |
+| [member_address.address_list](#) | POST | 地址列表 | true |
+| [member_address.address_info](#) | POST | 地址详细信息 | true |
+| [member_address.address_del](#) | POST | 地址删除 | true |
+| [member_address.address_add](#) | POST | 地址添加 | true |
+| [member_address.address_edit](#) | POST | 地址编辑 | true |
+| [area.area_list](#) | POST | 地区列表 | true |
 
 ---
 ## 会员登陆接口（POST）
