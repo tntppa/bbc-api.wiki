@@ -17,7 +17,7 @@
 | [member_address.address_add](#) | POST | 地址添加 |
 | [member_address.address_edit](#) | POST | 地址编辑 |
 | [area.area_list](#) | POST | 地区列表 |
-| [order.list](#) | POST | 订单列表 |
+| [member_order.order_list](#) | POST | 订单列表 |
 
 ---
 ## 会员登陆接口（POST）
@@ -263,4 +263,19 @@
 |:-------------:|:-------------|:-------------|
 | area_id 地区编号  | 为空时默认返回一级分类 |
 | area_name | 地区名称 | null |
+---
+## 订单列表接口（POST）
+* URL：member_order-order_list.html
+##### 请求参数
+---
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| key | 当前登录令牌 | null |
+---
+##### 返回数据
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| order_group_list  |  |
+| --area_name | 订单名称 | null |
+| ----area_name | 订单名称 | null |
 ---
