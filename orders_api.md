@@ -1,16 +1,16 @@
 # 订单相关接口列表
 ---
-| API列表 | 类型 | 描述 | mobileapi |
-|:-------------:|:-------------|:-------------|:---------|
-| [member_order.order_list](#) | POST | 订单列表 | true |
-| [member_order.order_cancel](#) | POST | 订单取消 | true |
-| [member_order.order_receive](#) | POST | 订单确认发货 | true |
-| [member_order.search_deliver](#) | POST | 订单物流信息 | true |
-| [member_cart.cart_list](#) | POST | 购物车列表 | true |
-| [member_cart.cart_add](#) | POST | 购物车添加 | true |
-| [member_cart.cart_del](#) | POST | 购物车删除 | true |
-| [member_cart.cart_edit_quantity](#) | POST | 购物车修改数量 | true |
-| [member_invoice. invoice_list](#) | POST | 发票列表 | true |
+| API列表 | 类型 | 描述 |
+|:-------------:|:-------------|:-------------|
+| [member_order.order_list](#) | POST | 订单列表 |
+| [member_order.order_cancel](#) | POST | 订单取消 |
+| [member_order.order_receive](#) | POST | 订单确认发货 |
+| [member_order.search_deliver](#) | POST | 订单物流信息 |
+| [member_cart.cart_list](#) | POST | 购物车列表 |
+| [member_cart.cart_add](#) | POST | 购物车添加 |
+| [member_cart.cart_del](#) | POST | 购物车删除 |
+| [member_cart.cart_edit_quantity](#) | POST | 购物车修改数量 |
+| [member_invoice. invoice_list](#) | POST | 发票列表 |
 ---
 ## 订单列表接口（POST）
 * URL：member_order-order_list.html
@@ -195,4 +195,48 @@
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
 | invoice_content_list | 发票信息列表 | null |
+---
+## 购买第一步接口（POST）
+* URL：member_buy-buy_step1.html
+##### 请求数据
+---
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| key | 当前登录令牌 | null |
+| cart_id | 购物参数 | 立即购买： 第一个数字为商品编号，第二个数字为购买数量，用竖线分割。例：232|1  
+购物车购买：第一个数字为购物车编号，第二个数字为购买数量，用竖线分割。多组用半角逗号分割，例：232|1,110|2 232商品购买1个，110商品购买2个 |
+| ifcart | 购物车购买标准 | null |
+---
+##### 返回数据
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| ifcart | 发票信息列表 | null |
+| store_cart_list | 发票信息列表 | null |
+| --goods_list | 发票信息列表 | null |
+| ----goods_num | 发票信息列表 | null |
+| ----goods_id | 发票信息列表 | null |
+| ----goods_commonid | 发票信息列表 | null |
+| ----store_id | 发票信息列表 | null |
+| ----goods_name | 发票信息列表 | null |
+| ----goods_price | 发票信息列表 | null |
+| ----goods_image_url | 发票信息列表 | null |
+| ----transport_id | 发票信息列表 | null |
+| ----goods_freight | 发票信息列表 | null |
+| ----goods_storage | 发票信息列表 | null |
+| ----state | 发票信息列表 | null |
+| ----storage_state | 发票信息列表 | null |
+| ----cart_id | 发票信息列表 | null |
+| ----bl_id | 发票信息列表 | null |
+| ----promotions_id | 发票信息列表 | null |
+| ----ifxianshi | 发票信息列表 | null |
+| ----premiums | 发票信息列表 | null |
+| ----goods_total | 发票信息列表 | null |
+| --store_goods_total | 发票信息列表 | null |
+| --store_mansong_rule_list | 发票信息列表 | null |
+| --store_vouche_list | 发票信息列表 | null |
+| --freight | 发票信息列表 | null |
+| --freight_message | 发票信息列表 | null |
+| --store_name | 发票信息列表 | null |
+| --store_name | 发票信息列表 | null |
+| --store_name | 发票信息列表 | null |
 ---
