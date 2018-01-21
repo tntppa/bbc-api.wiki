@@ -121,7 +121,7 @@
 
 ---
 
-## 发票列表接口（POST）
+## 购物车添加接口（POST）
 * URL：member_cart-cart_edit_quantity.html
 ##### 请求数据
 ---
@@ -138,7 +138,7 @@
 | goods_price | 商品价格 | null |
 | total_price | 商品总价 | null |
 ---
-## 购物车修改接口（POST）
+## 发票列表接口（POST）
 * URL：member_invoice-invoice_list.html
 ##### 请求数据
 ---
@@ -153,4 +153,46 @@
 | --inv_id | 发票编号 | null |
 | --inv_title | 发票抬头 | null |
 | --inv_content | 发票内容 | null |
+---
+## 发票添加接口（POST）
+* URL：member_invoice-invoice_add.html
+##### 请求数据
+---
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| key | 当前登录令牌 | null |
+| inv_title_select | 发票类型，可选值：person(个人) company(单位) | null |
+| inv_title | 发票抬头(inv_title_select为company时需要提交) | null |
+| inv_content | 发票抬头(inv_title_select为company时需要提交) | null |
+---
+##### 返回数据
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| inv_id | 发票编号 | null |
+---
+## 发票删除接口（POST）
+* URL：member_invoice-invoice_del.html
+##### 请求数据
+---
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| key | 当前登录令牌 | null |
+| inv_id | 发票编号 | null |
+---
+##### 返回数据
+'1'
+---
+## 发票内容列表接口（POST）
+* URL：member_invoice-invoice_content_list.html
+##### 请求数据
+---
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| key | 当前登录令牌 | null |
+| inv_id | 发票编号 | null |
+---
+##### 返回数据
+| 名称 | 描述1| 描述2 |
+|:-------------:|:-------------|:-------------|
+| invoice_content_list | 发票信息列表 | null |
 ---
