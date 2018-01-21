@@ -276,6 +276,26 @@
 | 名称 | 描述1| 描述2 |
 |:-------------:|:-------------|:-------------|
 | order_group_list  |  |
-| --area_name | 订单名称 | null |
-| ----area_name | 订单名称 | null |
+| --order_list | 订单列表 | null |
+| ----order_id | 订单ID | null |
+| ----order_sn | 订单SN | null |
+| ----store_name | 店铺名称 | null |
+| ----goods_amount | 商品总价 | null |
+| ----order_amount | 订单总价 | null |
+| ----pd_amount | 预存款支付总价 | null |
+| ----shipping_fee | 运费 | null |
+| ----state_desc | 状态文字 | null |
+| ----payment_name | 支付方式文字 | null |
+| ----if_cancel | 是否显示取消按钮 | true/false |
+| ----if_receive | 是否显示确认收货按钮 | true/false |
+| ----if_lock | 是否显示锁定中状态 | true/false |
+| ----if_deliver | 是否显示产品物流按钮 | true/false |
+| ----extend_order_goods | 订单商品列表 | null |
+| ------goods_name | 商品名称| null |
+| ------goods_price | 商品价格 | null |
+| ------goods_num | 商品购买数量 | null |
+| ------goods_image_url | 商品图片地址 | null |
+| --pay_amount | 支付总额 | 该字段存在且大于0时显示支付按钮 |
+| --add_time | 订单提交时间 | null |
+| --pay_sn | 支付编号 | null |
 ---
