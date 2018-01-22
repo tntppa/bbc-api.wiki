@@ -5,6 +5,11 @@
 | [seller_login.index](#) | POST | 商家登陆 | true |
 | [seller_logout.index](#) | POST | 商家退出登陆 | true |
 | [goods.goods_list](#) | POST | 商家商品列表 | true |
+| [seller_order.order_list](#) | POST | 商家订单列表 | true |
+| [seller_goods_class.class_list](#) | POST | 商家可用商品列表 | true |
+| [seller_goods_class.type_info](#) | POST | 商家规格属性 | true |
+| [seller_store_goods_class.class_list](#) | POST | 商家店铺商品列表 | true |
+| [seller_goods.goods_add](#) | POST | 商品发布列表 | true |
 ---
 ## 商家登陆接口（POST）
 * URL：seller_login-index.html
