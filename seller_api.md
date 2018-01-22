@@ -1,4 +1,4 @@
-# 商家相关接口列表（已停用）
+# 商家相关接口列表
 ---
 | API列表 | 类型 | 描述 | mobileapi |
 |:-------------:|:-------------|:-------------|:-------|
@@ -6,7 +6,7 @@
 | [seller_logout.index](#) | POST | 商家退出登陆 | true |
 | [goods.goods_list](#) | POST | 商家商品列表 | true |
 ---
-## 商家登陆接口（POST）（已停用）
+## 商家登陆接口（POST）
 * URL：seller_login-index.html
 ##### 请求数据
 ---
@@ -23,7 +23,7 @@
 | store_name| 店铺名称 | null |
 | key| 登录令牌 | null |
 ---
-## 商家退出登陆接口（POST）（已停用）
+## 商家退出登陆接口（POST）
 * URL：seller_logout-index.html
 ##### 请求数据
 ---
@@ -38,7 +38,7 @@
 * 失败 {"code":500,"datas":{"error":"错误信息"}}
 
 ---
-## 商家商品列表接口（POST）（已停用）
+## 商家商品列表接口（POST）
 * URL：seller_goods-goods_list.html
 ##### 请求数据
 ---
