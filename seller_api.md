@@ -171,13 +171,52 @@
 | 名称 | 描述1| 描述2 |
 |:-------------|:-------------|:-------------|
 | key | 当前登录令牌 | null |
-| key | 当前登录令牌 | null |
-| key | 当前登录令牌 | null |
+| cate_id | 商品分类编号 | null |
+| cate_name | 商品分类名称 | null |
+| g_name | 商品名称 | null |
+| g_jingle | 商品卖点 | null |
+| g_name | 提交的规格 | null |
+| g_jingle | 规格名称 | null |
+| spec | 规格值 | null |
+| sp_name | 当前登录令牌 | null |
+| sp_value | 当前登录令牌 | null |
+| type_id | 类型编号 | null |
+| attr | 商品属性 | null |
+| g_price | 商品价格 | null |
+| g_marketprice | 市场价 | null |
+| g_costprice | 成本价 | null |
+| g_discount | 折扣 | null |
+| g_storage | 商品库存 | null |
+| g_alarm | 库存预警值 | null |
+| g_serial | 商家货号 | null |
+| g_body | 商品描述 | null |
+| m_body | 手机描述 | null |
+| province_id | 所在地一级 | null |
+| city_id | 所在地二级 | null |
+| g_freight | 运费 | null |
+| freight |  使用运费模板 | 0-不使用 1-使用 |
+| transport_id | 运费模板编号 | null |
+| transport_title | 运费模板标题 | null |
+| g_vat | 是否增值税发票 | 0-否 1-是 |
+| sgcate_id | 本店分类编号 | null |
+| g_commend | 商品推荐 | 0-不推荐 1-推荐 |
+| image_path | 商品主图文件名称 | null |
+| image_all | 其它商品图文件名 | 用逗号分隔 |
+| g_state | 商品状态 | 0-下架 1-正常 |
 ---
 ##### 返回数据
-| 名称 | 描述1| 描述2 |
-|:-------------|:-------------|:-------------|
-| transport_list | 模板列表数组 | null |
-| --id | 模板编号 | null |
-| --title | 模板标题 | null |
+attr范例
+attr[206][name]=材质 206为属性编号，“材质”为属性名称
+attr[206][2050]=棉 206为属性编号，2050为属性所选值得编号，“棉”为属性所选值的文字
+返回数据
+common_id 商品公共编号
+商品图片上传
+请求接口(post)
+  index.php?act=seller_album&op=image_upload
+请求参数
+key 商家登录令牌
+name FILES字段名
+FILES 图片
+返回数据
+image_name 商城图片名称
 ---
